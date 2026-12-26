@@ -7,7 +7,7 @@
 
 The `DatePicker` and the view model both end up with January 1 of the year 100 years back. 1900-01-01 is .NET MAUI's own default `MinimumDate`, so no setting is needed.
 
-Follow-up to https://github.com/dotnet/maui/issues/15066.
+Issue: https://github.com/dotnet/maui/issues/42469, a follow-up to https://github.com/dotnet/maui/issues/15066.
 
 ## Run it
 
